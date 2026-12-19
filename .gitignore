@@ -4,5 +4,7 @@ __pycache__/
 .venv/
 .env
 *.docx
+!docs/111.docx
+!docs/Đồ án Python.docx
 *.zip
 tempCodeRunnerFile.py

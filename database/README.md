@@ -47,7 +47,7 @@ SET Link = N'content/grade11/L11_1/L11_1_Bai1.pdf'
 WHERE MaBai = N'L11_1_Bai1';
 ```
 
-4. Bổ sung dữ liệu CauHoi có MaBai hợp lệ, đáp án A/B/C/D, điểm phù hợp. Kiểm tra nội dung trước khi nhập; file Word 111.docx cục bộ chứa câu lệnh INSERT tham khảo nhưng chưa phải script chạy kèm repository.
+4. Bổ sung dữ liệu CauHoi có MaBai hợp lệ, đáp án A/B/C/D, điểm phù hợp. Kiểm tra nội dung trước khi nhập; file Word [111.docx](../docs/111.docx) chứa câu lệnh INSERT tham khảo nhưng chưa phải script chạy kèm repository.
 5. Kiểm tra số bản ghi và các link bằng SELECT.
 
 ```sql

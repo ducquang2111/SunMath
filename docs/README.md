@@ -1,10 +1,10 @@
-# Tài liệu đồ án (bản cục bộ)
+# Tài liệu đồ án
 
-Hai tài liệu Word được lưu trong thư mục SunMath trên máy người phát triển, **không có trong GitHub** vì .gitignore loại trừ *.docx.
+Hai file Word gốc của đồ án được lưu công khai trong thư mục này.
 
-| Tệp cục bộ | Nội dung thực tế |
+| Tệp | Nội dung thực tế |
 |---|---|
-| Đồ án Python.docx | Báo cáo cuối kỳ môn Lập trình Python cơ bản, đề tài Xây dựng ứng dụng hỗ trợ học, ôn luyện và giải bài tập Toán THPT có tích hợp AI; Trường Đại học Sài Gòn, nhóm 1, DDU1231, tháng 4/2025 |
-| 111.docx | Tài liệu chứa 4 khối lệnh SQL INSERT INTO CauHoi, gồm 80 dòng câu hỏi có mã bài thuộc 4 bài và nội dung đáp án tham khảo; cần rà soát trước khi nhập SQL |
+| [Đồ án Python.docx](%C4%90%E1%BB%93%20%C3%A1n%20Python.docx) | Báo cáo cuối kỳ môn Lập trình Python cơ bản, đề tài Xây dựng ứng dụng hỗ trợ học, ôn luyện và giải bài tập Toán THPT có tích hợp AI; Trường Đại học Sài Gòn, nhóm 1, DDU1231, tháng 4/2025. |
+| [111.docx](111.docx) | Bốn khối lệnh SQL INSERT INTO CauHoi, gồm 80 dòng câu hỏi thuộc 4 bài và đáp án tham khảo. Cần rà soát trước khi nhập SQL. |
 
-README này là danh mục, không thay thế nội dung báo cáo và không công bố file Word cục bộ. Bản clone GitHub vẫn có đầy đủ danh mục mã nguồn và PDF được Git theo dõi.
+Đây là tài liệu gốc từ quá trình thực hiện đồ án. File câu hỏi chưa phải script được tự động nạp vào database. Hai file được giữ nguyên nội dung và định dạng Word.
