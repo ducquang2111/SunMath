@@ -1,0 +1,1499 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1001</width>
+    <height>662</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">background-color: rgb(255, 255, 255);</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QGroupBox" name="groupBox">
+    <property name="geometry">
+     <rect>
+      <x>-10</x>
+      <y>60</y>
+      <width>1021</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <family>Calibri</family>
+      <pointsize>12</pointsize>
+      <weight>75</weight>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">border-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 rgba(0, 0, 0, 255), stop:1 rgba(255, 255, 255, 255)); border-radius: 10px;</string>
+    </property>
+    <property name="title">
+     <string/>
+    </property>
+    <widget class="QPushButton" name="Hocbai">
+     <property name="geometry">
+      <rect>
+       <x>180</x>
+       <y>10</y>
+       <width>131</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Calibri</family>
+       <pointsize>12</pointsize>
+       <weight>75</weight>
+       <bold>true</bold>
+       <underline>false</underline>
+      </font>
+     </property>
+     <property name="cursor">
+      <cursorShape>PointingHandCursor</cursorShape>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">border-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 rgba(0, 0, 0, 255), stop:1 rgba(255, 255, 255, 255)); border-radius: 10px;
+</string>
+     </property>
+     <property name="text">
+      <string>📘HỌC BÀI</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="Hoibai">
+     <property name="geometry">
+      <rect>
+       <x>370</x>
+       <y>10</y>
+       <width>101</width>
+       <height>28</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Calibri</family>
+       <pointsize>12</pointsize>
+       <weight>75</weight>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="cursor">
+      <cursorShape>PointingHandCursor</cursorShape>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">border-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 rgba(0, 0, 0, 255), stop:1 rgba(255, 255, 255, 255)); border-radius: 10px;</string>
+     </property>
+     <property name="text">
+      <string>💬 HỎI BÀI</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="Kiemtra">
+     <property name="geometry">
+      <rect>
+       <x>560</x>
+       <y>10</y>
+       <width>121</width>
+       <height>28</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Calibri</family>
+       <pointsize>12</pointsize>
+       <weight>75</weight>
+       <bold>true</bold>
+       <underline>true</underline>
+      </font>
+     </property>
+     <property name="cursor">
+      <cursorShape>PointingHandCursor</cursorShape>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">border-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 rgba(0, 0, 0, 255), stop:1 rgba(255, 255, 255, 255)); border-radius: 10px;
+color: rgb(77, 77, 239);</string>
+     </property>
+     <property name="text">
+      <string>📝KIỂM TRA</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="Trogiup">
+     <property name="geometry">
+      <rect>
+       <x>730</x>
+       <y>10</y>
+       <width>121</width>
+       <height>28</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Calibri</family>
+       <pointsize>12</pointsize>
+       <weight>75</weight>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="cursor">
+      <cursorShape>PointingHandCursor</cursorShape>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">border-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 rgba(0, 0, 0, 255), stop:1 rgba(255, 255, 255, 255)); border-radius: 10px;</string>
+     </property>
+     <property name="text">
+      <string>❓TRỢ GIÚP</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QLabel" name="backgr">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>90</y>
+      <width>1009</width>
+      <height>521</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>14</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">
+border-image: url(:/newPrefix/blu1.png);</string>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+   </widget>
+   <widget class="QGroupBox" name="groupBox_2">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>110</y>
+      <width>1011</width>
+      <height>51</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true"/>
+    </property>
+    <property name="title">
+     <string/>
+    </property>
+    <widget class="QPushButton" name="Lop10">
+     <property name="geometry">
+      <rect>
+       <x>280</x>
+       <y>10</y>
+       <width>101</width>
+       <height>31</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Calibri</family>
+       <pointsize>12</pointsize>
+       <weight>75</weight>
+       <bold>true</bold>
+       <underline>false</underline>
+      </font>
+     </property>
+     <property name="cursor">
+      <cursorShape>PointingHandCursor</cursorShape>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">border-radius: 5px;
+border-color: rgb(203, 203, 203);
+
+</string>
+     </property>
+     <property name="text">
+      <string>🎓LỚP 10</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="Lop11">
+     <property name="geometry">
+      <rect>
+       <x>470</x>
+       <y>10</y>
+       <width>93</width>
+       <height>28</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Calibri</family>
+       <pointsize>12</pointsize>
+       <weight>75</weight>
+       <bold>true</bold>
+       <underline>true</underline>
+      </font>
+     </property>
+     <property name="cursor">
+      <cursorShape>PointingHandCursor</cursorShape>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">border-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 rgba(0, 0, 0, 255), stop:1 rgba(255, 255, 255, 255)); border-radius: 10px;color: rgb(77, 77, 239);
+
+</string>
+     </property>
+     <property name="text">
+      <string>🎓LỚP 11</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="Lop12">
+     <property name="geometry">
+      <rect>
+       <x>650</x>
+       <y>10</y>
+       <width>93</width>
+       <height>28</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Calibri</family>
+       <pointsize>12</pointsize>
+       <weight>75</weight>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="cursor">
+      <cursorShape>PointingHandCursor</cursorShape>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">border-color: qlineargradient(spread:pad, x1:0, y1:0, x2:1, y2:0, stop:0 rgba(0, 0, 0, 255), stop:1 rgba(255, 255, 255, 255)); border-radius: 10px;
+</string>
+     </property>
+     <property name="text">
+      <string>🎓LỚP 12</string>
+     </property>
+    </widget>
+   </widget>
+   <widget class="QScrollArea" name="scrollArea">
+    <property name="geometry">
+     <rect>
+      <x>100</x>
+      <y>170</y>
+      <width>901</width>
+      <height>431</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>14</pointsize>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: transparent;
+    border: none;</string>
+    </property>
+    <property name="widgetResizable">
+     <bool>true</bool>
+    </property>
+    <widget class="QWidget" name="scrollAreaWidgetContents_2">
+     <property name="geometry">
+      <rect>
+       <x>0</x>
+       <y>0</y>
+       <width>901</width>
+       <height>1795</height>
+      </rect>
+     </property>
+     <layout class="QGridLayout" name="gridLayout_2">
+      <item row="45" column="0">
+       <widget class="QPushButton" name="L11_6_Bai4">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>14</pointsize>
+         </font>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">text-align: left;
+padding-left: 10px; /* để tạo khoảng cách lề bên trái */
+border-radius: 10px;
+</string>
+        </property>
+        <property name="text">
+         <string>Bài 4. Phương trình, bất phương trình mũ và lôgarit</string>
+        </property>
+       </widget>
+      </item>
+      <item row="40" column="0">
+       <widget class="QLabel" name="L11_6">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>15</pointsize>
+          <weight>75</weight>
+          <bold>true</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: rgb(77, 77, 239);</string>
+        </property>
+        <property name="text">
+         <string>Chương VI. HÀM SỐ MŨ VÀ HÀM SỐ LÔGARIT</string>
+        </property>
+       </widget>
+      </item>
+      <item row="13" column="0">
+       <widget class="QLabel" name="label_23">
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+      </item>
+      <item row="48" column="0">
+       <widget class="QLabel" name="label_37">
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+      </item>
+      <item row="22" column="0">
+       <widget class="QLabel" name="label_27">
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+      </item>
+      <item row="11" column="0">
+       <widget class="QLabel" name="label_38">
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+      </item>
+      <item row="66" column="0">
+       <widget class="QLabel" name="label_39">
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+      </item>
+      <item row="46" column="0">
+       <widget class="QLabel" name="label_40">
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+      </item>
+      <item row="51" column="0">
+       <widget class="QLabel" name="label_41">
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+      </item>
+      <item row="41" column="0">
+       <widget class="QLabel" name="label_42">
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+      </item>
+      <item row="35" column="0">
+       <widget class="QLabel" name="L11_5">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>15</pointsize>
+          <weight>75</weight>
+          <bold>true</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: rgb(77, 77, 239);</string>
+        </property>
+        <property name="text">
+         <string>Chương V. CÁC SỐ ĐẶC TRƯNG ĐO XU THẾ TRUNG TÂM 
+CHO MẪU SỐ LIỆU GHÉP NHÓM</string>
+        </property>
+       </widget>
+      </item>
+      <item row="50" column="0">
+       <widget class="QPushButton" name="L11_7_Bai2">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>14</pointsize>
+         </font>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">text-align: left;
+padding-left: 10px; /* để tạo khoảng cách lề bên trái */
+border-radius: 10px;
+</string>
+        </property>
+        <property name="text">
+         <string>Bài 2. Các quy tắc tính đạo hàm</string>
+        </property>
+       </widget>
+      </item>
+      <item row="43" column="0">
+       <widget class="QPushButton" name="L11_6_Bai2">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>14</pointsize>
+         </font>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">text-align: left;
+padding-left: 10px; /* để tạo khoảng cách lề bên trái */
+border-radius: 10px;
+</string>
+        </property>
+        <property name="text">
+         <string>Bài 2. Phép tính lôgarit</string>
+        </property>
+       </widget>
+      </item>
+      <item row="49" column="0">
+       <widget class="QPushButton" name="L11_7_Bai1">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>14</pointsize>
+         </font>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">text-align: left;
+padding-left: 10px; /* để tạo khoảng cách lề bên trái */
+border-radius: 10px;
+</string>
+        </property>
+        <property name="text">
+         <string>Bài 1. Đạo hàm</string>
+        </property>
+       </widget>
+      </item>
+      <item row="39" column="0">
+       <widget class="QLabel" name="label_43">
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+      </item>
+      <item row="32" column="0">
+       <widget class="QPushButton" name="L11_4_Bai4">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>14</pointsize>
+         </font>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">text-align: left;
+padding-left: 10px; /* để tạo khoảng cách lề bên trái */border-radius: 10px;
+
+</string>
+        </property>
+        <property name="text">
+         <string>Bài 4. Hai mặt phẳng song song</string>
+        </property>
+       </widget>
+      </item>
+      <item row="33" column="0">
+       <widget class="QPushButton" name="L11_4_Bai5">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>14</pointsize>
+         </font>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">text-align: left;
+padding-left: 10px; /* để tạo khoảng cách lề bên trái */border-radius: 10px;
+
+</string>
+        </property>
+        <property name="text">
+         <string>Bài 5. Phép chiếu song song</string>
+        </property>
+       </widget>
+      </item>
+      <item row="18" column="0">
+       <widget class="QPushButton" name="L11_2_Bai3">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>14</pointsize>
+         </font>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">text-align: left;
+padding-left: 10px; /* để tạo khoảng cách lề bên trái */border-radius: 10px;
+
+</string>
+        </property>
+        <property name="text">
+         <string>Bài 3. Cấp số nhân</string>
+        </property>
+       </widget>
+      </item>
+      <item row="25" column="0">
+       <widget class="QPushButton" name="L11_3_Bai3">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>14</pointsize>
+         </font>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">text-align: left;
+padding-left: 10px; /* để tạo khoảng cách lề bên trái */border-radius: 10px;
+
+</string>
+        </property>
+        <property name="text">
+         <string>Bài 3. Hàm số liên tục</string>
+        </property>
+       </widget>
+      </item>
+      <item row="57" column="0">
+       <widget class="QPushButton" name="L11_8_Bai4">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>14</pointsize>
+         </font>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">text-align: left;
+padding-left: 10px; /* để tạo khoảng cách lề bên trái */
+border-radius: 10px;
+</string>
+        </property>
+        <property name="text">
+         <string>Bài 4. Khoảng cách trong không gian</string>
+        </property>
+       </widget>
+      </item>
+      <item row="58" column="0">
+       <widget class="QPushButton" name="L11_8_Bai5">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>14</pointsize>
+         </font>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">text-align: left;
+padding-left: 10px; /* để tạo khoảng cách lề bên trái */
+border-radius: 10px;
+</string>
+        </property>
+        <property name="text">
+         <string>Bài 5. Góc giữa đường thẳng và mặt phẳng. Góc nhị diện</string>
+        </property>
+       </widget>
+      </item>
+      <item row="9" column="0">
+       <widget class="QPushButton" name="L11_1_Bai4">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>14</pointsize>
+         </font>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">text-align: left;
+padding-left: 10px; /* để tạo khoảng cách lề bên trái */border-radius: 10px;
+
+</string>
+        </property>
+        <property name="text">
+         <string>Bài 4. Hàm số lượng giác và đồ thị</string>
+        </property>
+       </widget>
+      </item>
+      <item row="10" column="0">
+       <widget class="QPushButton" name="L11_1_Bai5">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>14</pointsize>
+         </font>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">text-align: left;
+padding-left: 10px; /* để tạo khoảng cách lề bên trái */border-radius: 10px;
+
+</string>
+        </property>
+        <property name="text">
+         <string>Bài 5. Phương trình lượng giác cơ bản</string>
+        </property>
+       </widget>
+      </item>
+      <item row="12" column="0">
+       <widget class="QLabel" name="L11_2">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>15</pointsize>
+          <weight>75</weight>
+          <bold>true</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: rgb(77, 77, 239);</string>
+        </property>
+        <property name="text">
+         <string>Chương II. DÃY SỐ. CẤP SỐ CỘNG. CẤP SỐ NHÂN</string>
+        </property>
+       </widget>
+      </item>
+      <item row="27" column="0">
+       <widget class="QLabel" name="L11_4">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>15</pointsize>
+          <weight>75</weight>
+          <bold>true</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: rgb(77, 77, 239);</string>
+        </property>
+        <property name="text">
+         <string>Chương IV. ĐƯỜNG THẲNG VÀ MẶT PHẲNG 
+QUAN HỆ SONG SONG TRONG KHÔNG GIAN</string>
+        </property>
+       </widget>
+      </item>
+      <item row="42" column="0">
+       <widget class="QPushButton" name="L11_6_Bai1">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>14</pointsize>
+         </font>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">text-align: left;
+padding-left: 10px; /* để tạo khoảng cách lề bên trái */
+border-radius: 10px;
+</string>
+        </property>
+        <property name="text">
+         <string>Bài 1. Phép tính luỹ thừa</string>
+        </property>
+       </widget>
+      </item>
+      <item row="31" column="0">
+       <widget class="QPushButton" name="L11_4_Bai3">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>14</pointsize>
+         </font>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">text-align: left;
+padding-left: 10px; /* để tạo khoảng cách lề bên trái */border-radius: 10px;
+
+</string>
+        </property>
+        <property name="text">
+         <string>Bài 3. Đường thẳng và mặt phẳng song song</string>
+        </property>
+       </widget>
+      </item>
+      <item row="21" column="0">
+       <widget class="QLabel" name="L11_3">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>15</pointsize>
+          <weight>75</weight>
+          <bold>true</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: rgb(77, 77, 239);</string>
+        </property>
+        <property name="text">
+         <string>Chương III. GIỚI HẠN. HÀM SỐ LIÊN TỤC</string>
+        </property>
+       </widget>
+      </item>
+      <item row="67" column="0">
+       <widget class="QLabel" name="label_44">
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+      </item>
+      <item row="44" column="0">
+       <widget class="QPushButton" name="L11_6_Bai3">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>14</pointsize>
+         </font>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">text-align: left;
+padding-left: 10px; /* để tạo khoảng cách lề bên trái */
+border-radius: 10px;
+</string>
+        </property>
+        <property name="text">
+         <string>Bài 3. Hàm số mũ. Hàm số lôgarit</string>
+        </property>
+       </widget>
+      </item>
+      <item row="38" column="0">
+       <widget class="QPushButton" name="L11_5_Bai2">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>14</pointsize>
+         </font>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">text-align: left;
+padding-left: 10px; /* để tạo khoảng cách lề bên trái */
+border-radius: 10px;
+</string>
+        </property>
+        <property name="text">
+         <string>Bài 2. Trung vị và tứ phân vị của mẫu số liệu ghép nhóm</string>
+        </property>
+       </widget>
+      </item>
+      <item row="3" column="0">
+       <widget class="QLabel" name="L11_1">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>15</pointsize>
+          <weight>75</weight>
+          <italic>false</italic>
+          <bold>true</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: rgb(77, 77, 239);</string>
+        </property>
+        <property name="text">
+         <string>Chương I. HÀM SỐ LƯỢNG GIÁC VÀ PHƯƠNG TRÌNH LƯỢNG GIÁC</string>
+        </property>
+       </widget>
+      </item>
+      <item row="8" column="0">
+       <widget class="QPushButton" name="L11_1_Bai3">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>14</pointsize>
+         </font>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">text-align: left;
+padding-left: 10px; /* để tạo khoảng cách lề bên trái */border-radius: 10px;
+
+</string>
+        </property>
+        <property name="text">
+         <string>Bài 3. Các công thức lượng giác</string>
+        </property>
+       </widget>
+      </item>
+      <item row="30" column="0">
+       <widget class="QPushButton" name="L11_4_Bai2">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>14</pointsize>
+         </font>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">text-align: left;
+padding-left: 10px; /* để tạo khoảng cách lề bên trái */border-radius: 10px;
+
+</string>
+        </property>
+        <property name="text">
+         <string>Bài 2. Hai đường thẳng song song</string>
+        </property>
+       </widget>
+      </item>
+      <item row="24" column="0">
+       <widget class="QPushButton" name="L11_3_Bai2">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>14</pointsize>
+         </font>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">text-align: left;
+padding-left: 10px; /* để tạo khoảng cách lề bên trái */border-radius: 10px;
+
+</string>
+        </property>
+        <property name="text">
+         <string>Bài 2. Giới hạn của hàm số</string>
+        </property>
+       </widget>
+      </item>
+      <item row="29" column="0">
+       <widget class="QPushButton" name="L11_4_Bai1">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>14</pointsize>
+         </font>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">text-align: left;
+padding-left: 10px; /* để tạo khoảng cách lề bên trái */border-radius: 10px;
+
+</string>
+        </property>
+        <property name="text">
+         <string>Bài 1. Điểm, đường thẳng và mặt phẳng trong không gian</string>
+        </property>
+       </widget>
+      </item>
+      <item row="26" column="0">
+       <widget class="QLabel" name="label_45">
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+      </item>
+      <item row="28" column="0">
+       <widget class="QLabel" name="label_46">
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+      </item>
+      <item row="34" column="0">
+       <widget class="QLabel" name="label_47">
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+      </item>
+      <item row="53" column="0">
+       <widget class="QLabel" name="label_48">
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+      </item>
+      <item row="64" column="0">
+       <widget class="QLabel" name="label_49">
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+      </item>
+      <item row="36" column="0">
+       <widget class="QLabel" name="label_50">
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+      </item>
+      <item row="59" column="0">
+       <widget class="QLabel" name="label_51">
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+      </item>
+      <item row="19" column="0">
+       <widget class="QLabel" name="label_52">
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+      </item>
+      <item row="37" column="0">
+       <widget class="QPushButton" name="L11_5_Bai1">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>14</pointsize>
+         </font>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">text-align: left;
+padding-left: 10px; /* để tạo khoảng cách lề bên trái */border-radius: 10px;
+
+</string>
+        </property>
+        <property name="text">
+         <string>Bài 1. Số trung bình và mốt của mẫu số liệu ghép nhóm</string>
+        </property>
+       </widget>
+      </item>
+      <item row="23" column="0">
+       <widget class="QPushButton" name="L11_3_Bai1">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>14</pointsize>
+         </font>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">text-align: left;
+padding-left: 10px; /* để tạo khoảng cách lề bên trái */border-radius: 10px;
+
+</string>
+        </property>
+        <property name="text">
+         <string>Bài 1. Giới hạn của dãy số</string>
+        </property>
+       </widget>
+      </item>
+      <item row="47" column="0">
+       <widget class="QLabel" name="L11_7">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>15</pointsize>
+          <weight>75</weight>
+          <bold>true</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: rgb(77, 77, 239);</string>
+        </property>
+        <property name="text">
+         <string>Chương VII. ĐẠO HÀM</string>
+        </property>
+       </widget>
+      </item>
+      <item row="7" column="0">
+       <widget class="QPushButton" name="L11_1_Bai2">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>14</pointsize>
+         </font>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">text-align: left;
+padding-left: 10px; /* để tạo khoảng cách lề bên trái */border-radius: 10px;
+
+</string>
+        </property>
+        <property name="text">
+         <string>Bài 2. Giá trị lượng giác của một góc lượng giác</string>
+        </property>
+       </widget>
+      </item>
+      <item row="52" column="0">
+       <widget class="QLabel" name="L11_8">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>15</pointsize>
+          <weight>75</weight>
+          <bold>true</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: rgb(77, 77, 239);</string>
+        </property>
+        <property name="text">
+         <string>Chương VIII. QUAN HỆ VUÔNG GÓC TRONG KHÔNG GIAN</string>
+        </property>
+       </widget>
+      </item>
+      <item row="62" column="0">
+       <widget class="QPushButton" name="L11_9_Bai1">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>14</pointsize>
+         </font>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">text-align: left;
+padding-left: 10px; /* để tạo khoảng cách lề bên trái */
+border-radius: 10px;</string>
+        </property>
+        <property name="text">
+         <string>Bài 1. Biến cố giao và quy tắc nhân xác suất</string>
+        </property>
+       </widget>
+      </item>
+      <item row="63" column="0">
+       <widget class="QPushButton" name="L11_9_Bai2">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>14</pointsize>
+         </font>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">text-align: left;
+padding-left: 10px; /* để tạo khoảng cách lề bên trái */
+border-radius: 10px;</string>
+        </property>
+        <property name="text">
+         <string>Bài 2. Biến cố hợp và quy tắc cộng xác suất</string>
+        </property>
+       </widget>
+      </item>
+      <item row="60" column="0">
+       <widget class="QLabel" name="L11_9">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>15</pointsize>
+          <weight>75</weight>
+          <bold>true</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: rgb(77, 77, 239);</string>
+        </property>
+        <property name="text">
+         <string>Chương IX. XÁC SUẤT</string>
+        </property>
+       </widget>
+      </item>
+      <item row="1" column="0">
+       <widget class="QLabel" name="label">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>19</pointsize>
+          <weight>75</weight>
+          <bold>true</bold>
+          <underline>false</underline>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">color: rgb(72, 72, 72);</string>
+        </property>
+        <property name="text">
+         <string>NỘI DUNG KHOÁ HỌC</string>
+        </property>
+       </widget>
+      </item>
+      <item row="61" column="0">
+       <widget class="QLabel" name="label_53">
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+      </item>
+      <item row="2" column="0">
+       <widget class="QLabel" name="label_54">
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+      </item>
+      <item row="4" column="0">
+       <widget class="QLabel" name="label_55">
+        <property name="text">
+         <string/>
+        </property>
+       </widget>
+      </item>
+      <item row="56" column="0">
+       <widget class="QPushButton" name="L11_8_Bai3">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>14</pointsize>
+         </font>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">text-align: left;
+padding-left: 10px; /* để tạo khoảng cách lề bên trái */
+border-radius: 10px;
+</string>
+        </property>
+        <property name="text">
+         <string>Bài 3. Hai mặt phẳng vuông góc</string>
+        </property>
+       </widget>
+      </item>
+      <item row="16" column="0">
+       <widget class="QPushButton" name="L11_2_Bai1">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>14</pointsize>
+         </font>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">text-align: left;
+padding-left: 10px; /* để tạo khoảng cách lề bên trái */border-radius: 10px;
+
+</string>
+        </property>
+        <property name="text">
+         <string>Bài 1. Dãy số	</string>
+        </property>
+       </widget>
+      </item>
+      <item row="5" column="0">
+       <widget class="QPushButton" name="L11_1_Bai1">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>14</pointsize>
+         </font>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">text-align: left;
+padding-left: 10px; /* để tạo khoảng cách lề bên trái */
+border-radius: 10px;
+</string>
+        </property>
+        <property name="text">
+         <string>Bài 1. Góc lượng giác</string>
+        </property>
+       </widget>
+      </item>
+      <item row="55" column="0">
+       <widget class="QPushButton" name="L11_8_Bai2">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>14</pointsize>
+         </font>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">text-align: left;
+padding-left: 10px; /* để tạo khoảng cách lề bên trái */
+border-radius: 10px;
+</string>
+        </property>
+        <property name="text">
+         <string>Bài 2. Đường thăng vuông góc với mặt phẳng</string>
+        </property>
+       </widget>
+      </item>
+      <item row="17" column="0">
+       <widget class="QPushButton" name="L11_2_Bai2">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>14</pointsize>
+         </font>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">text-align: left;
+padding-left: 10px; /* để tạo khoảng cách lề bên trái */border-radius: 10px;
+
+</string>
+        </property>
+        <property name="text">
+         <string>Bài 2. Cấp số cộng</string>
+        </property>
+       </widget>
+      </item>
+      <item row="54" column="0">
+       <widget class="QPushButton" name="L11_8_Bai1">
+        <property name="font">
+         <font>
+          <family>Times New Roman</family>
+          <pointsize>14</pointsize>
+         </font>
+        </property>
+        <property name="cursor">
+         <cursorShape>PointingHandCursor</cursorShape>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">text-align: left;
+padding-left: 10px; /* để tạo khoảng cách lề bên trái */
+border-radius: 10px;
+</string>
+        </property>
+        <property name="text">
+         <string>Bài 1. Hai đường thẳng vuông góc</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </widget>
+   </widget>
+   <widget class="QWidget" name="widget" native="true">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>-50</y>
+      <width>1001</width>
+      <height>130</height>
+     </rect>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: rgb(77, 77, 239);
+</string>
+    </property>
+    <widget class="QLineEdit" name="Timkiem">
+     <property name="geometry">
+      <rect>
+       <x>290</x>
+       <y>61</y>
+       <width>421</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>11</pointsize>
+       <weight>50</weight>
+       <bold>false</bold>
+      </font>
+     </property>
+     <property name="tabletTracking">
+      <bool>false</bool>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: rgb(255, 255, 255);
+ color: white; 
+  border-radius: 13px;
+border-color: rgb(85, 85, 0);
+  border: 2px solid white; </string>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="placeholderText">
+      <string>  Tìm kiếm bài học, bài tập,...</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="Avt">
+     <property name="geometry">
+      <rect>
+       <x>850</x>
+       <y>60</y>
+       <width>41</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="cursor">
+      <cursorShape>PointingHandCursor</cursorShape>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: rgb(255, 255, 255);
+border-image: url(:/newPrefix/avatar-trang-4.jpg);
+ color: white; 
+    border-radius: 20px;
+border-color: rgb(85, 85, 0);
+    border: 2px solid #2c3e50; </string>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+    </widget>
+    <widget class="QLabel" name="Tcn">
+     <property name="geometry">
+      <rect>
+       <x>900</x>
+       <y>70</y>
+       <width>91</width>
+       <height>21</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <family>Calibri</family>
+       <pointsize>10</pointsize>
+      </font>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: rgb(255, 255, 255);</string>
+     </property>
+     <property name="text">
+      <string>Quốc Kỳ</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="Sunmath">
+     <property name="geometry">
+      <rect>
+       <x>70</x>
+       <y>60</y>
+       <width>211</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>18</pointsize>
+       <weight>75</weight>
+       <bold>true</bold>
+      </font>
+     </property>
+     <property name="cursor">
+      <cursorShape>PointingHandCursor</cursorShape>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: rgb(255, 255, 255); border-radius: 10px;</string>
+     </property>
+     <property name="text">
+      <string>SUNMATH</string>
+     </property>
+    </widget>
+    <widget class="QPushButton" name="GuiTK">
+     <property name="geometry">
+      <rect>
+       <x>720</x>
+       <y>61</y>
+       <width>51</width>
+       <height>41</height>
+      </rect>
+     </property>
+     <property name="font">
+      <font>
+       <pointsize>13</pointsize>
+       <weight>50</weight>
+       <bold>false</bold>
+      </font>
+     </property>
+     <property name="cursor">
+      <cursorShape>PointingHandCursor</cursorShape>
+     </property>
+     <property name="styleSheet">
+      <string notr="true">color: rgb(255, 255, 255);
+ color: white; 
+  border-radius: 13px;
+border-color: rgb(85, 85, 0);
+  border: 2px solid white; </string>
+     </property>
+     <property name="text">
+      <string>🔍</string>
+     </property>
+    </widget>
+   </widget>
+   <zorder>widget</zorder>
+   <zorder>backgr</zorder>
+   <zorder>groupBox</zorder>
+   <zorder>groupBox_2</zorder>
+   <zorder>scrollArea</zorder>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>1001</width>
+     <height>24</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources>
+  <include location="../assets/bgr.qrc"/>
+ </resources>
+ <connections/>
+</ui>
