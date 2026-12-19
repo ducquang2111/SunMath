@@ -67,7 +67,7 @@ flowchart TD
 | 12 | 6 | 17 | 19 |
 | **Tổng** | **25** | **76** | **88** |
 
-Các số liệu trên được đếm từ script SQL và thư mục tài liệu, không phải số liệu người dùng thực tế hay kết quả đánh giá. PDF gồm các bài riêng lẻ và một số tài liệu tổng hợp chương; số PDF không phải số bài học độc lập. Script SQL tạo 6 bảng, có 3 tài khoản mẫu, chưa chèn dữ liệu vào bảng `CauHoi` và có 72/76 bản ghi bài với `Link = NULL`. Bản Word chứa câu hỏi SQL bổ sung chỉ nằm cục bộ theo `.gitignore`.
+Các số liệu trên được đếm từ script SQL và thư mục tài liệu, không phải số liệu người dùng thực tế hay kết quả đánh giá. PDF gồm các bài riêng lẻ và một số tài liệu tổng hợp chương; số PDF không phải số bài học độc lập. Script SQL tạo 6 bảng, có 3 tài khoản mẫu, chưa chèn dữ liệu vào bảng `CauHoi` và có 76/76 bản ghi bài với `Link = NULL`. Bản Word chứa 80 dòng câu hỏi tham khảo thuộc 4 bài, chỉ nằm cục bộ theo `.gitignore` và chưa được nhập vào script chính.
 
 ## Cấu trúc mã nguồn
 

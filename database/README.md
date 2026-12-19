@@ -33,7 +33,7 @@ erDiagram
 | TaiKhoan | 3 |
 | TaiKhoan_Lop | 0 |
 
-Trong 76 bài, 72 dòng Link là NULL; các link còn lại cần kiểm tra lại trên máy triển khai. Tài khoản trong script dành cho dữ liệu thử nghiệm. Không đưa thông tin đăng nhập thật vào script.
+Cả 76 bài có Link là NULL, vì vậy cần gán đường dẫn tới tài liệu PDF trước khi mở bài trong ứng dụng. Tài khoản trong script dành cho dữ liệu thử nghiệm. Không đưa thông tin đăng nhập thật vào script.
 
 ## Cấu hình chạy
 
